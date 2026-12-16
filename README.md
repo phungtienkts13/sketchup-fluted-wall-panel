@@ -15,3 +15,11 @@ Works on **SketchUp 2021–2027** (Windows & macOS).
 - **8 Free SketchUp Plugins ($0+):** [phungtienkts.gumroad.com](https://phungtienkts.gumroad.com/)
 
 If you run into anything odd on your model, email me at **phungtien.kts@gmail.com** — Timmy.
+
+---
+
+### Full Specs, Previews & More SketchUp Tools
+- **VN Panel Pro Page (Screenshots & Specs):** [phungtienkts13.github.io/plugins/vn-panel-pro/](https://phungtienkts13.github.io/plugins/vn-panel-pro/)
+- **NEW — VN Surface Pro (7-Day Free Trial):** [phungtienkts13.github.io/plugins/vn-surface-pro](https://phungtienkts13.github.io/plugins/vn-surface-pro/)
+- **8 Free Standalone SketchUp Plugins ($0+):** [phungtienkts13.github.io/free-sketchup-plugins](https://phungtienkts13.github.io/free-sketchup-plugins/)
+- **Complete 17-Plugin Catalog:** [phungtienkts13.github.io](https://phungtienkts13.github.io/)
